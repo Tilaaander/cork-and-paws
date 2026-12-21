@@ -1,4 +1,4 @@
-<!doctype html><html lang="sv"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cork & Paws 0.27</title><style>*{box-sizing:border-box}body{margin:0;background:#b9ddeb;font:16px system-ui;color:white;overflow:hidden}canvas{display:block}#menu,#finish{position:absolute;inset:0;background:linear-gradient(120deg,#102b42ee,#102b4266);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}h1{font-size:clamp(35px,6vw,75px);text-shadow:0 6px 25px #0006;font-style:italic;margin:0;letter-spacing:-3px}#cards{display:flex;gap:16px}.card{width:min(42vw,300px);background:#ffffff18;border:2px solid #ffffff44;border-radius:20px;overflow:hidden;text-align:center;cursor:pointer}.card.sel{border-color:#ffcf54;background:#ffffff30}.preview{height:min(32vh,250px)}h2{margin:8px}button{background:#ffcf54;color:#152b40;border:0;border-radius:10px;padding:12px 24px;font:bold 17px system-ui;cursor:pointer}#hud{position:absolute;top:20px;left:20px;right:20px;display:none;justify-content:space-between;text-shadow:0 2px 5px #123;font-weight:bold;pointer-events:none}#hud b{font-size:32px}#notice{position:absolute;top:25%;width:100%;text-align:center;font-size:30px;font-weight:900;text-shadow:0 2px 6px #123;pointer-events:none}#touch{position:absolute;bottom:15px;left:0;right:0;display:none;justify-content:center;gap:8px}#touch button{padding:12px;touch-action:none}#finish{display:none}#err{position:absolute;top:0;background:#812;padding:12px;display:none}#menu{background:radial-gradient(ellipse at 50% 20%,#427e9b55,transparent 65%),linear-gradient(135deg,#102337,#274c65)}.card{box-shadow:0 12px 35px #0005}.card p{color:#c6e4f3}#hud>div{background:#102b42bb;padding:10px 18px;border-radius:12px}#touch{visibility:hidden}@media(pointer:coarse){#touch{visibility:visible}}#menu small{color:#c4e0ef}#menu{gap:8px;overflow:auto;padding:16px;justify-content:safe center}.showcase{height:clamp(120px,32vh,260px);width:min(360px,85vw);border-radius:16px;overflow:hidden;border:1px solid #ffffff55}#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;width:min(470px,93vw)}#cards .card{width:auto;padding:10px 6px;font-weight:bold;border-radius:8px}#characterInfo{min-height:18px}#menu h1{font-size:clamp(26px,5vw,52px)}@media(max-height:620px){#menu{gap:5px}.showcase{height:22vh}#cards .card{padding:5px}}#danger{position:fixed;inset:0;pointer-events:none;z-index:2;opacity:0;background:radial-gradient(ellipse at center,transparent 42%,rgba(160,0,0,.27) 72%,rgba(235,12,12,.85) 100%);transition:opacity .28s}#danger.active{animation:dangerPulse 1.4s ease-in-out infinite}#danger.steady{opacity:.55;animation:none}@keyframes dangerPulse{0%,100%{opacity:.25}50%{opacity:.82}}@media(prefers-reduced-motion:reduce){#danger.active{animation:none;opacity:.55}}#hud,#notice,#touch{z-index:3}#finish,#menu{z-index:4}#soundSettings{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;font-size:12px}#soundSettings input[type=range]{width:90px}#muteGame{position:absolute;bottom:15px;right:15px;z-index:5;font-size:13px;padding:8px 12px;display:none}
+<!doctype html><html lang="sv"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cork & Paws 0.28</title><style>*{box-sizing:border-box}body{margin:0;background:#b9ddeb;font:16px system-ui;color:white;overflow:hidden}canvas{display:block}#menu,#finish{position:absolute;inset:0;background:linear-gradient(120deg,#102b42ee,#102b4266);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}h1{font-size:clamp(35px,6vw,75px);text-shadow:0 6px 25px #0006;font-style:italic;margin:0;letter-spacing:-3px}#cards{display:flex;gap:16px}.card{width:min(42vw,300px);background:#ffffff18;border:2px solid #ffffff44;border-radius:20px;overflow:hidden;text-align:center;cursor:pointer}.card.sel{border-color:#ffcf54;background:#ffffff30}.preview{height:min(32vh,250px)}h2{margin:8px}button{background:#ffcf54;color:#152b40;border:0;border-radius:10px;padding:12px 24px;font:bold 17px system-ui;cursor:pointer}#hud{position:absolute;top:20px;left:20px;right:20px;display:none;justify-content:space-between;text-shadow:0 2px 5px #123;font-weight:bold;pointer-events:none}#hud b{font-size:32px}#notice{position:absolute;top:25%;width:100%;text-align:center;font-size:30px;font-weight:900;text-shadow:0 2px 6px #123;pointer-events:none}#touch{position:absolute;bottom:15px;left:0;right:0;display:none;justify-content:center;gap:8px}#touch button{padding:12px;touch-action:none}#finish{display:none}#err{position:absolute;top:0;background:#812;padding:12px;display:none}#menu{background:radial-gradient(ellipse at 50% 20%,#427e9b55,transparent 65%),linear-gradient(135deg,#102337,#274c65)}.card{box-shadow:0 12px 35px #0005}.card p{color:#c6e4f3}#hud>div{background:#102b42bb;padding:10px 18px;border-radius:12px}#touch{visibility:hidden}@media(pointer:coarse){#touch{visibility:visible}}#menu small{color:#c4e0ef}#menu{gap:8px;overflow:auto;padding:16px;justify-content:safe center}.showcase{height:clamp(120px,32vh,260px);width:min(360px,85vw);border-radius:16px;overflow:hidden;border:1px solid #ffffff55}#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;width:min(470px,93vw)}#cards .card{width:auto;padding:10px 6px;font-weight:bold;border-radius:8px}#characterInfo{min-height:18px}#menu h1{font-size:clamp(26px,5vw,52px)}@media(max-height:620px){#menu{gap:5px}.showcase{height:22vh}#cards .card{padding:5px}}#danger{position:fixed;inset:0;pointer-events:none;z-index:2;opacity:0;background:radial-gradient(ellipse at center,transparent 42%,rgba(160,0,0,.27) 72%,rgba(235,12,12,.85) 100%);transition:opacity .28s}#danger.active{animation:dangerPulse 1.4s ease-in-out infinite}#danger.steady{opacity:.55;animation:none}@keyframes dangerPulse{0%,100%{opacity:.25}50%{opacity:.82}}@media(prefers-reduced-motion:reduce){#danger.active{animation:none;opacity:.55}}#hud,#notice,#touch{z-index:3}#finish,#menu{z-index:4}#soundSettings{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;font-size:12px}#soundSettings input[type=range]{width:90px}#muteGame{position:absolute;bottom:15px;right:15px;z-index:5;font-size:13px;padding:8px 12px;display:none}
 #switch{display:none;position:absolute;top:calc(100% + 6px);left:50%;transform:translateX(-50%);background:#ffd264;color:#152f44;letter-spacing:1px;font-size:12px;padding:4px 11px;text-shadow:none;border-radius:20px}
 #touch{justify-content:space-between;align-items:end;pointer-events:none;bottom:max(15px,env(safe-area-inset-bottom));padding:0 max(12px,env(safe-area-inset-right)) 0 max(12px,env(safe-area-inset-left));--pad:min(39vw,42vh,166px);user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 #touch>*{pointer-events:auto;touch-action:none}
@@ -53,7 +53,7 @@
 #nameDialog section{display:flex;justify-content:space-between}
 #nameDialog small{color:#c6e4f3}
 #result{overflow-wrap:anywhere;max-width:95vw}
-</style><div id="menu"><h1>CORK & PAWS</h1><div style='position:absolute;top:20px;right:24px;font-weight:800;letter-spacing:2px'>VERSION 0.27</div><div>ALPINE FREESTYLE • VERSION 0.27</div><select id="discipline" aria-label="Spelläge"><option value="park">Freestyle · hopp och rails</option><option value="chase">Hinder och yeti</option></select><label style='font-size:13px'>Grafik: <select id='quality' style='padding:5px;border-radius:5px'><option value='fast'>Prestanda</option><option value='high'>Hög · skarpare bild</option></select></label><div id="p0" class="preview showcase"></div><div id="cards"><div class="card sel" data-i="0">Skier 1</div><div class="card" data-i="1">Slush</div><div class="card" data-i="2">Skier 2</div><div class="card" data-i="3">Skier 3</div><div class="card" data-i="4">Skier 4</div><div class="card" data-i="5">Small Skier</div><div class="card" data-i="6" style="grid-column:span 3">Granny Glide</div></div><div id="nameRow"><small id="characterInfo">Freestyleåkare</small><button id="rename">Byt namn</button></div>
+</style><div id="menu"><h1>CORK & PAWS</h1><div style='position:absolute;top:20px;right:24px;font-weight:800;letter-spacing:2px'>VERSION 0.28</div><div>ALPINE FREESTYLE • VERSION 0.28</div><select id="discipline" aria-label="Spelläge"><option value="park">Freestyle · hopp och rails</option><option value="chase">Hinder och yeti</option></select><label style='font-size:13px'>Grafik: <select id='quality' style='padding:5px;border-radius:5px'><option value='fast'>Prestanda</option><option value='high'>Hög · skarpare bild</option></select></label><div id="p0" class="preview showcase"></div><div id="cards"><div class="card sel" data-i="0">Skier 1</div><div class="card" data-i="1">Slush</div><div class="card" data-i="2">Skier 2</div><div class="card" data-i="3">Skier 3</div><div class="card" data-i="4">Skier 4</div><div class="card" data-i="5">Small Skier</div><div class="card" data-i="6" style="grid-column:span 3">Granny Glide</div></div><div id="nameRow"><small id="characterInfo">Freestyleåkare</small><button id="rename">Byt namn</button></div>
 <dialog id="nameDialog" aria-labelledby="nameLabel"><form id="nameForm">
 <label id="nameLabel" for="skierName">Byt namn på åkaren</label>
 <input id="skierName" required maxlength="20" autocomplete="off" spellcheck="false">
@@ -688,7 +688,7 @@ function hitObstacle(oldx,oldz,oldy){
     const t=T.MathUtils.clamp((a.z-oldz)/(z-oldz),0,1);
     if(Math.abs(T.MathUtils.lerp(oldx,x,t)-a.x)>a.width+.32)continue;
     if(T.MathUtils.lerp(oldy,y,t)>a.group.position.y+a.height)continue;
-    grinding=null;grindTime=0;beginFall();spin=flip=grab=0;
+    grinding=null;grindTime=0;beginFall(x-a.x||lateral||1);spin=flip=grab=0;
     say('KRASCH! '+a.kind.toUpperCase()+'!');return true;
   }
   return false;
@@ -754,14 +754,182 @@ function updateImported(){
   branches.geometry=d<(high?115:42)?detailedFir:d<(high?210:110)?farFir:horizonFir;
  }
  if(player&&!fallPhase)applyCharacter(player,selected);}
-let carve=0,lateral=0,landing=0,camLook=new T.Vector3(),camPos=new T.Vector3(),camBank=0,camReady=false;const blend=(rate,dt)=>1-Math.exp(-rate*dt);const debris=[];let fallClock=0,fallSpeed=0,fallSide=0,fallAngle=0,fallPhase='',restClock=0;
-function clearDebris(){for(let d of debris){scene.remove(d.obj);d.original.visible=true;}debris.length=0;fallPhase='';}
-function beginFall(){if(fallPhase)return;chain=0;lastCombo='';flightPose=flipGoal=0;player.userData.twist=0;player.userData.switchRide=false;$('trick').hidden=true;fallPhase='tumble';fallClock=0;fallSpeed=v;lateral=carve=0;fallSide=(Math.random()>.5?1:-1)*2.8;fallAngle=0;crash=1;air=false;player.position.set(x,y,-z);player.rotation.set(flip,spin+(backwards?Math.PI:0),0);rideSwitch(false);hopRequested=false;spinGoal=0;player.updateMatrixWorld(true);for(let original of [...(player.userData.skis||[]),...(player.userData.walker?[player.userData.walker]:[])]){const obj=original.clone(true);original.getWorldPosition(obj.position);original.getWorldQuaternion(obj.quaternion);original.getWorldScale(obj.scale);original.visible=false;scene.add(obj);debris.push({obj,original,vx:(Math.random()>.5?1:-1)*(2+Math.random()*5),vy:3+Math.random()*4,vz:v*.6+Math.random()*4,rx:(Math.random()-.5)*12,ry:(Math.random()-.5)*14,rz:(Math.random()-.5)*12});}effect('crash');say('KRASCH!');}
-function updateFall(dt){fallClock+=dt;for(let d of debris){let p=d.obj.position;d.vy-=19*dt;p.x+=d.vx*dt;p.z-=d.vz*dt;p.y+=d.vy*dt;let floor=ground(p.x,-p.z)+.09;if(p.y<floor){p.y=floor;d.vy=Math.abs(d.vy)*.28;if(d.vy<.8)d.vy=0;d.vx*=Math.exp(-3*dt);d.vz*=Math.exp(-3*dt);d.rx*=Math.exp(-4*dt);d.ry*=Math.exp(-4*dt);d.rz*=Math.exp(-4*dt);}d.obj.rotateX(d.rx*dt);d.obj.rotateY(d.ry*dt);d.obj.rotateZ(d.rz*dt);}
-if(fallPhase==='tumble'){fallSpeed=Math.max(0,fallSpeed-9*dt);fallSide*=Math.exp(-2*dt);x=T.MathUtils.clamp(x+fallSide*dt,-17,17);z+=fallSpeed*dt;v=fallSpeed;fallAngle+=dt*(2.5+fallSpeed*.35);y=ground(x,z)+.45+Math.abs(Math.sin(fallAngle))*.45;player.rotation.set(fallAngle,fallAngle*.32,Math.sin(fallAngle)*.7);animateSkier(player,Math.sin(fallAngle)*.85,.5+.35*Math.sin(fallAngle*1.3),.25,dt,true,fallClock);for(let a of player.userData.arms)a.rotation.x=Math.sin(fallAngle*1.7)*1.3;if(fallSpeed===0){fallPhase='rest';restClock=0;}}
-else if(fallPhase==='rest'){v=0;restClock+=dt;y=ground(x,z)+.35;player.rotation.set(0,0,Math.PI/2);if(restClock>1){fallPhase='rise';restClock=0;say('Reser sig…');}}
-else if(fallPhase==='rise'){v=0;restClock+=dt;let t=Math.min(1,restClock/1.35),ease=t*t*(3-2*t);y=ground(x,z)+.35*(1-ease);player.rotation.set(0,0,(1-ease)*Math.PI/2);animateSkier(player,0,.9*(1-ease)+.3,0,dt,false,fallClock);for(let a of player.userData.arms)a.rotation.x=-.8*Math.sin(t*Math.PI);if(t===1){clearDebris();crash=.85;v=3;keys[' ']=false;effect('recover');say('Kör igen!');}}
-player.position.set(x,y,-z);player.scale.y=1;cullCourse();updateImported();for(let obj of importedAssets.children)obj.visible=-obj.position.z>z-35&&-obj.position.z<z+130;sun.position.set(x+18,y+15,-z-39);sun.target.position.set(x,y,-z-1);cam.position.lerp(new T.Vector3(x*.85,y+3.2,-z+8),blend(5,dt));cam.up.set(0,1,0);cam.lookAt(x,y+.5,-z-6);camReady=false;sky.position.copy(cam.position);$('speed').textContent=Math.round(v*3.6)+' km/h';$('progress').textContent=Math.min(100,Math.floor(z/LENGTH*100))+'% • '+Math.max(0,Math.ceil(LENGTH-z))+' m kvar';r.render(scene,cam);}
+let carve=0,lateral=0,landing=0,camLook=new T.Vector3(),camPos=new T.Vector3(),camBank=0,camReady=false;const blend=(rate,dt)=>1-Math.exp(-rate*dt);const debris=[];
+let fallPhase='',fall=null;
+function clearDebris(){
+ for(const d of debris){scene.remove(d.obj);d.original.visible=true}
+ debris.length=0;fallPhase='';fall=null;
+}
+const easeFall=(u)=>T.MathUtils.smootherstep(u,0,1);
+function beginFall(hit=0,impact=0){
+ if(fallPhase)return;
+ const side=Math.sign(hit||lateral||carve||Math.sin(spin)||Math.sin(flip))||1;
+ const scale=selected===1?.7:roster[selected].scale;
+ const speed=Math.hypot(v,lateral),energy=T.MathUtils.clamp((speed+impact*.65-8)/21,0,1);
+ const q=player.quaternion.clone();
+ // Retain the last rendered pose and the velocity at contact.
+ fall={side,scale,energy,q,t:0,still:0,rise:0,speed:v*.84,dx:lateral*.66+side*(hit?2.3:.85),
+       height:Math.max(0,y-ground(x,z))+.89*scale,dy:Math.min(0,-impact*.15),
+       yaw:-Math.atan2(lateral,v),collapse:(.42-.16*energy)*Math.sqrt(scale),
+       landed:false};
+ fallPhase='tumble';chain=0;lastCombo='';flightPose=flipGoal=0;
+ player.userData.twist=0;player.userData.switchRide=false;
+ $('trick').hidden=true;crash=1;air=false;grinding=null;grindTime=0;
+ hopRequested=false;spinGoal=0;rideSwitch(false);
+ player.updateMatrixWorld(true);
+ const kit=[...(player.userData.skis||[]),...(player.userData.walker?[player.userData.walker]:[])];
+ for(const [i,original] of kit.entries()){
+   const obj=original.clone(true),sign=i%2?1:-1;
+   original.getWorldPosition(obj.position);original.getWorldQuaternion(obj.quaternion);original.getWorldScale(obj.scale);
+   original.visible=false;scene.add(obj);
+   debris.push({obj,original,dx:lateral*.55+sign*(1.9+Math.random()*2.9),dy:1.55+energy*2+Math.random(),
+    dz:v*(.59+Math.random()*.32),pitch:sign*(3+energy*5),spin:sign*(2+Math.random()*4),
+    bank:(Math.random()-.5)*8,walker:original===player.userData.walker});
+ }
+ lateral=carve=braking=landing=0;
+ effect('crash');say('KRASCH!');
+}
+function looseGear(dt){
+ for(const d of debris){
+   const o=d.obj,p=o.position;
+   d.dy-=18*dt;p.x+=d.dx*dt;p.z-=d.dz*dt;p.y+=d.dy*dt;
+   o.rotateX(d.pitch*dt);o.rotateY(d.spin*dt);o.rotateZ(d.bank*dt);
+   const axis=vec(0,0,1).applyQuaternion(o.quaternion);
+   const len=d.walker?.6:((selected===1?.32:.96)*d.original.scale.z);
+   let floor=ground(p.x,-p.z);
+   for(const f of [-len,len])floor=Math.max(floor,ground(p.x+axis.x*f,-p.z-axis.z*f)-axis.y*f);
+   if(p.y<=floor+.035){
+    p.y=floor+.035;d.dy=d.dy< -2?-d.dy*.19:0;
+    const friction=Math.exp(-dt*2.7);d.dx*=friction;d.dz*=friction;d.spin*=friction;d.bank*=friction;d.pitch*=friction;
+    const yaw=Math.atan2(axis.x,axis.z);
+    const slope=ground(p.x-axis.x*.5,-p.z+axis.z*.5)-ground(p.x+axis.x*.5,-p.z-axis.z*.5);
+    o.quaternion.slerp(new T.Quaternion().setFromEuler(new T.Euler(Math.atan(slope),yaw,0,'YXZ')),blend(14,dt));
+   }
+   if(fallPhase==='rise'&&fall.rise>.8){
+    const t=easeFall((fall.rise-.8)/.57);
+    o.scale.copy(d.original.scale).multiplyScalar(1-t);
+    d.original.visible=t>.92;
+   }
+ }
+}
+// Fit the pose to the slope at the boots, hips, shoulders and helmet.
+// Each contact is evaluated in world space, including on the side of a ramp.
+function supportHeight(rig){
+ player.updateMatrixWorld(true);
+ let correction=-Infinity;
+ function contactAt(o,x,y,z,radius){
+   const p=vec(x,y,z).applyMatrix4(o.matrixWorld);
+   correction=Math.max(correction,ground(p.x,-p.z)+radius-p.y);
+ }
+ if(rig){
+   const s=fall.scale;
+   contactAt(rig.torso,0,0,0,.225*s);
+   contactAt(rig.torso,0,.39,0,.26*s);
+   contactAt(rig.head,0,.055,0,.25*s);
+   for(const a of rig.arms){
+    contactAt(rig.torso,a.side*.305,.49,0,.134*s);
+    contactAt(a.elbow,0,0,0,.10*s);contactAt(a.hand,0,0,0,.09*s);
+   }
+   for(const l of rig.legs){
+    contactAt(l.knee,0,0,0,.13*s);
+    contactAt(l.boot,0,-.055,-.11,.115*s);contactAt(l.boot,0,-.055,.065,.11*s);
+   }
+ }else{
+   contactAt(player,0,.72,.24,.25);contactAt(player,0,.95,-.53,.24);
+   for(const f of [-1,1])for(const d of [-1,1])contactAt(player,.17*f,.17,.35*d,.09);
+ }
+ return correction;
+}
+function fallPose(down,push,tuck){
+ const f=fall,r=player.userData.rig;
+ if(!r)return;
+ // Fold the lower leg, let the upper knee trail, and brace with the downhill hand.
+ const a=down*f.side;
+ const settle=easeFall((f.t-f.collapse-.3)/.65);
+ r.torso.rotation.x+=down*.27-.29*push;
+ r.head.rotation.x+=down*.18;
+ r.head.rotation.z+=a*.22;
+ for(const leg of r.legs){
+   const n=leg.side,low=n===f.side;
+   const hip=r.torso.position.clone().add(vec(n*.15,0,0));
+   const foot=leg.boot.position;
+   foot.lerp(hip.clone().add(vec(n*.063-f.side*.072*settle,-.70+.29*tuck+(low?0:.12*settle),low?.18:.35)),down);
+   leg.boot.rotation.x+=down*(low?.44:.75);
+   const mid=solveJoint(foot,hip,.427,.43,vec(n*.13,0,-1));
+   leg.knee.position.copy(mid);placeSegment(leg.shin,mid,foot);placeSegment(leg.thigh,hip,mid);
+ }
+ for(const arm of r.arms){
+   const n=arm.side,low=n===f.side,sh=vec(n*.305,.50,0),hand=arm.hand.position;
+   const target=low?vec(n*.31,.47,-.55):vec(n*.19,.22,-.47);
+   hand.lerp(target,down);
+   if(low)hand.lerp(vec(n*.59,-.085,-.40),push);
+   const d=hand.clone().sub(sh);if(d.length()>.72)hand.copy(sh).add(d.setLength(.72));
+   const elbow=solveJoint(sh,hand,.36,.365,vec(low?-n*.46:n*.7,-.85,.2));
+   placeSegment(arm.upper,sh,elbow);placeSegment(arm.fore,elbow,hand);arm.elbow.position.copy(elbow);
+ }
+}
+function updateFall(dt){
+ const f=fall,rig=player.userData.rig;
+ f.t+=dt;
+ if(fallPhase==='tumble'){
+   const incline=ground(x,z+1)-ground(x,z);
+   const resistance=T.MathUtils.clamp(7.5+incline*10+.23*f.speed,4,15);
+   const old=f.speed;f.speed=Math.max(0,old-resistance*dt);
+   const travel=(old+f.speed)*.5*dt;
+   z+=travel;x=T.MathUtils.clamp(x+f.dx*dt,-18,18);f.dx*=Math.exp(-2.35*dt);
+   if(!f.speed&&f.t>f.collapse+.5){fallPhase='rest';f.dx=0}
+ }else if(fallPhase==='rest'){
+   if((f.still+=dt)>.72){fallPhase='rise';say('Reser sig…')}
+ }else f.rise+=dt;
+ v=f.speed;
+ const rise=easeFall(f.rise/1.08),stand=easeFall((f.rise-.84)/.66);
+ const drop=easeFall(f.t/f.collapse),down=drop*(1-rise);
+ const push=Math.sin(Math.PI*rise),tuck=1-easeFall((f.t-f.collapse)/.78);
+ const slope=Math.atan(ground(x,z+.5)-ground(x,z-.5));
+ const bank=Math.atan(ground(x+.5,z)-ground(x-.5,z));
+ const aim=new T.Quaternion().setFromEuler(new T.Euler(slope,0,bank*(1-stand)));
+ const slideYaw=(f.yaw+f.side*(.28+.47*f.energy))*(1-rise);
+ const tilt=-f.side*(1.458*down-.055*push);
+ aim.multiply(new T.Quaternion().setFromAxisAngle(axisY,slideYaw));
+ aim.multiply(new T.Quaternion().setFromAxisAngle(vec(0,0,1),tilt));
+ // A glancing impact slides on one side. A hard impact rolls across a tucked shoulder.
+ const roll=easeFall((f.t-f.collapse*.52)/(.66+.24*f.energy));
+ const twist=f.side*(.24+1.53*f.energy)*Math.sin(roll*Math.PI);
+ aim.multiply(new T.Quaternion().setFromAxisAngle(axisY,twist-f.side*.15*down));
+ player.quaternion.copy(f.q).slerp(aim,easeFall(f.t/(f.collapse*1.04)));
+ player.scale.y=1;
+ const bend=T.MathUtils.lerp(.46+.44*tuck+.51*rise,.23,stand);
+ animateSkier(player,0,bend,0,dt,false,0);
+ fallPose(down,push,tuck);
+ const pivot=rig?rig.torso.position.clone().multiplyScalar(f.scale):vec(0,.66,0);
+ const offset=pivot.clone().applyQuaternion(player.quaternion);
+ const floor=ground(x,z);
+ player.position.set(x-offset.x+pivot.x*(1-down),floor-offset.y,-z-offset.z+pivot.z*(1-down));
+ const support=supportHeight(rig);
+ f.dy-=18*dt;f.height+=f.dy*dt;
+ if(f.height<=support){
+   f.height=support;f.dy=0;
+   if(!f.landed&&drop>.7){f.landed=true;effect('land')}
+ }
+ player.position.y+=T.MathUtils.lerp(f.height,pivot.y,stand);
+ y=floor;looseGear(dt);
+ spray(dt,f.side*down*.58);
+ if(f.rise>=1.5){
+   clearDebris();crash=.85;v=3;keys[' ']=false;effect('recover');say('Kör igen!');
+ }
+ cullCourse();updateImported();
+ for(let obj of importedAssets.children)obj.visible=-obj.position.z>z-35&&-obj.position.z<z+130;
+ sun.position.set(x+18,y+15,-z-39);sun.target.position.set(x,y,-z-1);
+ followCamera(dt,performance.now());
+ // Frame the body lower through the slide, then return to the selected view.
+ const focus=easeFall(f.t/.48)*(1-easeFall(f.rise/1.42));
+ const target=vec(x,floor+f.scale*.48,-z);
+ const ahead=cam.getWorldDirection(vec(0,0,0)).multiplyScalar(cam.position.distanceTo(target)).add(cam.position);
+ cam.lookAt(ahead.lerp(target,.68*focus));
+ $('speed').textContent=Math.round(v*3.6)+' km/h';
+ $('progress').textContent=Math.min(100,Math.floor(z/LENGTH*100))+'% • '+Math.max(0,Math.ceil(LENGTH-z))+' m kvar';
+ r.render(scene,cam);
+}
 // Original procedural sound effects. One audio context, shared noise, bounded voice count.
 const audio={ctx:null,master:null,noise:null,loops:{},muted:false,nextBeat:0,lastGrowl:0};
 function unlockAudio(){try{if(!audio.ctx){let AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;let c=audio.ctx=new AC();audio.master=c.createGain();let limiter=c.createDynamicsCompressor();limiter.threshold.value=-16;limiter.ratio.value=5;audio.master.connect(limiter);limiter.connect(c.destination);audio.noise=c.createBuffer(1,c.sampleRate*2,c.sampleRate);let d=audio.noise.getChannelData(0),last=0;for(let i=0;i<d.length;i++){last=.2*last+.8*(Math.random()*2-1);d[i]=last;}for(let [name,type,freq] of [['snow','bandpass',820],['wind','lowpass',550],['rail','bandpass',1800]]){let src=c.createBufferSource(),filter=c.createBiquadFilter(),gain=c.createGain();src.buffer=audio.noise;src.loop=true;filter.type=type;filter.frequency.value=freq;filter.Q.value=.7;gain.gain.value=0;src.connect(filter);filter.connect(gain);gain.connect(audio.master);src.start();audio.loops[name]={gain,filter};}}if(audio.ctx.state==='suspended')audio.ctx.resume().catch(()=>{});volumeAudio();}catch(e){console.warn('Audio unavailable',e);}}
@@ -958,7 +1126,7 @@ if(!air){
   const pitch=T.MathUtils.clamp((ground(x,z+1)-ground(x,z-1))*.5,-.4,.4);
   const resistance=.25+.0036*v*v+Math.abs(steer)*v*.068+(backwards?.32:0);
   const accel=-19*pitch-resistance+5.4*tuck-14*braking;
-  v=T.MathUtils.clamp(v+dt*accel,6,23);
+  v=T.MathUtils.clamp(v+dt*accel,crash>0?Math.min(6,v+dt*4):6,23);
 }
 if(crash>0){crash-=dt;v=Math.min(v,9)}
 if(air)lateral=T.MathUtils.clamp(lateral+steer*3.4*dt,-11,11);
@@ -987,7 +1155,7 @@ if(!air){
     landing=Math.min(1,impact/13);air=false;y=g;
     const halves=Math.round(spin/Math.PI),flips=Math.round(flip/(2*Math.PI));
     const yawError=Math.abs(spin-halves*Math.PI),flipError=Math.abs(flip-flips*2*Math.PI);
-    if(yawError>.84||flipError>.95){beginFall();spin=flip=grab=0;return;}
+    if(yawError>.84||flipError>.95){beginFall(0,impact);spin=flip=grab=0;return;}
     if(!park&&crash<=0&&z>oldz&&hitObstacle(oldx,oldz,oldy))return;
     award(halves,flips,Math.max(yawError,flipError),impact);
     flightPose=flipGoal=0;
