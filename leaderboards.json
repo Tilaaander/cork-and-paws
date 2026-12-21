@@ -1,0 +1,15 @@
+{
+  "park": [],
+  "chase": [],
+  "powder": [],
+  "legacy": [
+    {
+      "name": "Chris",
+      "points": 15960
+    },
+    {
+      "name": "Lord Chris",
+      "points": 14250
+    }
+  ]
+}
