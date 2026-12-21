@@ -24,7 +24,11 @@ jobs:
           import base64, json, os, re, urllib.request, urllib.error
           url='https://cork-paws-top5.tallsaffron32.chatgpt.site/api/top'
           boards={}
-          for key in ['park','chase','powder','legacy']:
+          with urllib.request.urlopen(url.replace('/top','/maps'),timeout=15) as result:
+              courses=json.loads(result.read(8192))
+          assert isinstance(courses,dict) and 'legacy' in courses
+          for key in courses:
+              assert re.fullmatch('[a-z0-9-]{1,32}', key)
               with urllib.request.urlopen(url+'?map='+key,timeout=15) as result:
                   board=json.loads(result.read(4096))
               assert isinstance(board,list) and len(board)<=5
