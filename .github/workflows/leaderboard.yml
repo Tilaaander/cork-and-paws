@@ -1,0 +1,48 @@
+name: Sync Cork and Paws top five
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/leaderboard.yml'
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: cork-paws-top-five
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Mirror published scores if changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, re, urllib.request, urllib.error
+          url='https://cork-paws-top5.tallsaffron32.chatgpt.site/api/top'
+          with urllib.request.urlopen(url,timeout=15) as result:
+              board=json.loads(result.read(4096))
+          assert isinstance(board,list) and len(board)<=5
+          for row in board:
+              assert set(row)=={'name','points'}
+              assert re.fullmatch(r'[A-Za-zÅÄÖåäöÉé0-9 _-]{2,15}',row['name'])
+              assert type(row['points']) is int and 0<row['points']<=500000
+          endpoint='https://api.github.com/repos/'+os.environ['GITHUB_REPOSITORY']+'/contents/leaderboard.json'
+          headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Content-Type':'application/json'}
+          data=json.dumps(board,ensure_ascii=False,indent=2).encode()+b'\n'
+          body={'message':'Sync top five','content':base64.b64encode(data).decode(),'branch':'main'}
+          try:
+              with urllib.request.urlopen(urllib.request.Request(endpoint,headers=headers),timeout=15) as response:
+                  current=json.load(response)
+              if base64.b64decode(current['content'])==data:
+                  print('Top five unchanged')
+                  raise SystemExit
+              body['sha']=current['sha']
+          except urllib.error.HTTPError as error:
+              if error.code!=404: raise
+          with urllib.request.urlopen(urllib.request.Request(endpoint,headers=headers,data=json.dumps(body).encode(),method='PUT'),timeout=20) as result:
+              print('Synced',len(board),'results',result.status)
+          PY
