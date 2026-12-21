@@ -1,7 +1,13 @@
 {
   "park": [],
   "chase": [],
-  "powder": [],
+  "powder": [
+    {
+      "name": "Christoffer",
+      "points": 3644
+    }
+  ],
+  "night": [],
   "legacy": [
     {
       "name": "Chris",
