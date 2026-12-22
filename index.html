@@ -1,4 +1,4 @@
-<!doctype html><html lang="sv"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cork & Paws 0.31</title><style>*{box-sizing:border-box}body{margin:0;background:#b9ddeb;font:16px system-ui;color:white;overflow:hidden}canvas{display:block}#menu,#finish{position:absolute;inset:0;background:linear-gradient(120deg,#102b42ee,#102b4266);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}h1{font-size:clamp(35px,6vw,75px);text-shadow:0 6px 25px #0006;font-style:italic;margin:0;letter-spacing:-3px}#cards{display:flex;gap:16px}.card{width:min(42vw,300px);background:#ffffff18;border:2px solid #ffffff44;border-radius:20px;overflow:hidden;text-align:center;cursor:pointer}.card.sel{border-color:#ffcf54;background:#ffffff30}.preview{height:min(32vh,250px)}h2{margin:8px}button{background:#ffcf54;color:#152b40;border:0;border-radius:10px;padding:12px 24px;font:bold 17px system-ui;cursor:pointer}#hud{position:absolute;top:20px;left:20px;right:20px;display:none;justify-content:space-between;text-shadow:0 2px 5px #123;font-weight:bold;pointer-events:none}#hud b{font-size:32px}#notice{position:absolute;top:25%;width:100%;text-align:center;font-size:30px;font-weight:900;text-shadow:0 2px 6px #123;pointer-events:none}#touch{position:absolute;bottom:15px;left:0;right:0;display:none;justify-content:center;gap:8px}#touch button{padding:12px;touch-action:none}#finish{display:none}#err{position:absolute;top:0;background:#812;padding:12px;display:none}#menu{background:radial-gradient(ellipse at 50% 20%,#427e9b55,transparent 65%),linear-gradient(135deg,#102337,#274c65)}.card{box-shadow:0 12px 35px #0005}.card p{color:#c6e4f3}#hud>div{background:#102b42bb;padding:10px 18px;border-radius:12px}#touch{visibility:hidden}@media(pointer:coarse){#touch{visibility:visible}}#menu small{color:#c4e0ef}#menu{gap:8px;overflow:auto;padding:16px;justify-content:safe center}.showcase{height:clamp(120px,32vh,260px);width:min(360px,85vw);border-radius:16px;overflow:hidden;border:1px solid #ffffff55}#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;width:min(470px,93vw)}#cards .card{width:auto;padding:10px 6px;font-weight:bold;border-radius:8px}#characterInfo{min-height:18px}#menu h1{font-size:clamp(26px,5vw,52px)}@media(max-height:620px){#menu{gap:5px}.showcase{height:22vh}#cards .card{padding:5px}}#danger{position:fixed;inset:0;pointer-events:none;z-index:2;opacity:0;background:radial-gradient(ellipse at center,transparent 42%,rgba(160,0,0,.27) 72%,rgba(235,12,12,.85) 100%);transition:opacity .28s}#danger.active{animation:dangerPulse 1.4s ease-in-out infinite}#danger.steady{opacity:.55;animation:none}@keyframes dangerPulse{0%,100%{opacity:.25}50%{opacity:.82}}@media(prefers-reduced-motion:reduce){#danger.active{animation:none;opacity:.55}}#hud,#notice,#touch{z-index:3}#finish,#menu{z-index:4}#soundSettings{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;font-size:12px}#soundSettings input[type=range]{width:90px}#muteGame{position:absolute;bottom:15px;right:15px;z-index:5;font-size:13px;padding:8px 12px;display:none}
+<!doctype html><html lang="sv"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cork & Paws 0.32</title><style>*{box-sizing:border-box}body{margin:0;background:#b9ddeb;font:16px system-ui;color:white;overflow:hidden}canvas{display:block}#menu,#finish{position:absolute;inset:0;background:linear-gradient(120deg,#102b42ee,#102b4266);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}h1{font-size:clamp(35px,6vw,75px);text-shadow:0 6px 25px #0006;font-style:italic;margin:0;letter-spacing:-3px}#cards{display:flex;gap:16px}.card{width:min(42vw,300px);background:#ffffff18;border:2px solid #ffffff44;border-radius:20px;overflow:hidden;text-align:center;cursor:pointer}.card.sel{border-color:#ffcf54;background:#ffffff30}.preview{height:min(32vh,250px)}h2{margin:8px}button{background:#ffcf54;color:#152b40;border:0;border-radius:10px;padding:12px 24px;font:bold 17px system-ui;cursor:pointer}#hud{position:absolute;top:20px;left:20px;right:20px;display:none;justify-content:space-between;text-shadow:0 2px 5px #123;font-weight:bold;pointer-events:none}#hud b{font-size:32px}#notice{position:absolute;top:25%;width:100%;text-align:center;font-size:30px;font-weight:900;text-shadow:0 2px 6px #123;pointer-events:none}#touch{position:absolute;bottom:15px;left:0;right:0;display:none;justify-content:center;gap:8px}#touch button{padding:12px;touch-action:none}#finish{display:none}#err{position:absolute;top:0;background:#812;padding:12px;display:none}#menu{background:radial-gradient(ellipse at 50% 20%,#427e9b55,transparent 65%),linear-gradient(135deg,#102337,#274c65)}.card{box-shadow:0 12px 35px #0005}.card p{color:#c6e4f3}#hud>div{background:#102b42bb;padding:10px 18px;border-radius:12px}#touch{visibility:hidden}@media(pointer:coarse){#touch{visibility:visible}}#menu small{color:#c4e0ef}#menu{gap:8px;overflow:auto;padding:16px;justify-content:safe center}.showcase{height:clamp(120px,32vh,260px);width:min(360px,85vw);border-radius:16px;overflow:hidden;border:1px solid #ffffff55}#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;width:min(470px,93vw)}#cards .card{width:auto;padding:10px 6px;font-weight:bold;border-radius:8px}#characterInfo{min-height:18px}#menu h1{font-size:clamp(26px,5vw,52px)}@media(max-height:620px){#menu{gap:5px}.showcase{height:22vh}#cards .card{padding:5px}}#danger{position:fixed;inset:0;pointer-events:none;z-index:2;opacity:0;background:radial-gradient(ellipse at center,transparent 42%,rgba(160,0,0,.27) 72%,rgba(235,12,12,.85) 100%);transition:opacity .28s}#danger.active{animation:dangerPulse 1.4s ease-in-out infinite}#danger.steady{opacity:.55;animation:none}@keyframes dangerPulse{0%,100%{opacity:.25}50%{opacity:.82}}@media(prefers-reduced-motion:reduce){#danger.active{animation:none;opacity:.55}}#hud,#notice,#touch{z-index:3}#finish,#menu{z-index:4}#soundSettings{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;font-size:12px}#soundSettings input[type=range]{width:90px}#muteGame{position:absolute;bottom:15px;right:15px;z-index:5;font-size:13px;padding:8px 12px;display:none}
 #switch{display:none;position:absolute;top:calc(100% + 6px);left:50%;transform:translateX(-50%);background:#ffd264;color:#152f44;letter-spacing:1px;font-size:12px;padding:4px 11px;text-shadow:none;border-radius:20px}
 #touch{justify-content:space-between;align-items:end;pointer-events:none;bottom:max(15px,env(safe-area-inset-bottom));padding:0 max(12px,env(safe-area-inset-right)) 0 max(12px,env(safe-area-inset-left));--pad:min(39vw,42vh,166px);user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 #touch>*{pointer-events:auto;touch-action:none}
@@ -150,7 +150,7 @@
 <div><div class="step31"><span>01 / VÄLJ ÅKARE</span><span id="number31"></span></div><div id="rider31" aria-live="polite"></div><small id="characterInfo"></small><div id="cards"><button class="card" data-i="0" aria-label="Kurt Kullerbytta"></button><button class="card" data-i="1" aria-label="Slush"></button><button class="card" data-i="2" aria-label="Älgis Presley"></button><button class="card" data-i="3" aria-label="Pelle Pingvin"></button><button class="card" data-i="4" aria-label="Ture Tupp"></button><button class="card" data-i="5" aria-label="Mini-Maja"></button><button class="card" data-i="6" aria-label="Granny Glide"></button></div><button id="go31">Välj bana →</button></div></section>
 <section id="maps31" hidden><div class="step31"><span>02 / VÄLJ BANA</span><button id="back31">← Byt åkare</button></div><select hidden id="discipline" aria-label="Bana"><option value="park">Freestyle · hopp och rails</option><option value="chase">Hinder och yeti</option><option value="powder">Offpist · Vildfjället</option><option value="night">Kvällsåkning · Norrsken</option></select><div id="courseList"></div><button id="start">Starta åket →</button></section>
 <footer><button id="showBoard">🏆 Topp 5</button><a href="./minigolf.html">⛳ Anders spelar minigolf ↗</a></footer>
-<dialog id="settings31"><div class="bar31"><strong>Inställningar</strong><button id="closeSettings">Klar</button></div><label style='font-size:13px'>Grafik: <select id='quality' style='padding:5px;border-radius:5px'><option value='fast'>Prestanda</option><option value='high'>Hög · skarpare bild</option></select></label><label style='font-size:13px'>Kamera: <select id='cameraMode' style='padding:5px;border-radius:5px'><option value='third' selected>Third person</option><option value='action'>Action</option><option value='classic'>Klassisk</option></select></label><div id="soundSettings"><label>🔊 Volym <input id="volume" type="range" min="0" max="100" value="65"></label><label><input id="reduceFlash" type="checkbox"> Fast yetivarning</label></div><label>Repris över 1 000 p<input type="checkbox" id="replayOn" checked></label><button id="rename">Byt namn på åkaren</button><small id="mobileHelp">Dra på styrplattan för att svänga, öka farten eller bromsa. Tryck 180° för att hoppa och vända. Tryck Volt i luften. Håll Grab med styrplattan åt vänster, rakt eller höger för tre olika grepp.</small><small id="desktopHelp">← → styr • ↑ fart • ↓ broms • Space hopp • X 180° • Q spin • E volt • F grab + ← Mute / → Double • Esc meny</small><small>VERSION 0.31</small></dialog><dialog id="topDialog" aria-label="Topp 5 per karta"><div class="boardHeading"><b>🏆 TOPP 5</b><button id="closeBoard">Stäng ✕</button></div><select id="ranking" aria-label="Karta för topplista" style="width:100%;margin:12px 0 2px;background:#ffcf54;color:#152d41;font:bold 15px system-ui;border:0;border-radius:8px;padding:10px"><option value="park">Freestyle</option><option value="chase">Hinder och yeti</option><option value="powder">Offpist · Vildfjället</option><option value="night">Kvällsåkning · Norrsken</option><option value="legacy">Tidigare gemensam lista</option></select><ol id="menuBoard"  class="boardList"></ol><p id="menuNote" aria-live="polite"></p><button id="reloadBoard">Uppdatera</button></dialog>
+<dialog id="settings31"><div class="bar31"><strong>Inställningar</strong><button id="closeSettings">Klar</button></div><label style='font-size:13px'>Grafik: <select id='quality' style='padding:5px;border-radius:5px'><option value='fast'>Prestanda</option><option value='high'>Hög · skarpare bild</option></select></label><label style='font-size:13px'>Kamera: <select id='cameraMode' style='padding:5px;border-radius:5px'><option value='third' selected>Third person</option><option value='action'>Action</option><option value='classic'>Klassisk</option></select></label><div id="soundSettings"><label>🔊 Volym <input id="volume" type="range" min="0" max="100" value="65"></label><label><input id="reduceFlash" type="checkbox"> Fast yetivarning</label></div><label>Repris över 1 000 p<input type="checkbox" id="replayOn" checked></label><button id="rename">Byt namn på åkaren</button><small id="mobileHelp">Dra på styrplattan för att svänga, öka farten eller bromsa. Tryck 180° för att hoppa och vända. Tryck Volt i luften. Håll Grab med styrplattan åt vänster, rakt eller höger för tre olika grepp.</small><small id="desktopHelp">← → styr • ↑ fart • ↓ broms • Space hopp • X 180° • Q spin • E volt • F grab + ← Mute / → Double • Esc meny</small><small>VERSION 0.32</small></dialog><dialog id="topDialog" aria-label="Topp 5 per karta"><div class="boardHeading"><b>🏆 TOPP 5</b><button id="closeBoard">Stäng ✕</button></div><select id="ranking" aria-label="Karta för topplista" style="width:100%;margin:12px 0 2px;background:#ffcf54;color:#152d41;font:bold 15px system-ui;border:0;border-radius:8px;padding:10px"><option value="park">Freestyle</option><option value="chase">Hinder och yeti</option><option value="powder">Offpist · Vildfjället</option><option value="night">Kvällsåkning · Norrsken</option><option value="legacy">Tidigare gemensam lista</option></select><ol id="menuBoard"  class="boardList"></ol><p id="menuNote" aria-live="polite"></p><button id="reloadBoard">Uppdatera</button></dialog>
 <dialog id="nameDialog" aria-labelledby="nameLabel"><form id="nameForm">
 <label id="nameLabel" for="skierName">Byt namn på åkaren</label>
 <input id="skierName" required maxlength="20" autocomplete="off" spellcheck="false">
@@ -164,7 +164,7 @@
 import * as T from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 const $=id=>document.getElementById(id), mat=c=>new T.MeshStandardMaterial({color:c,roughness:.85}), snow=new T.MeshStandardMaterial({color:0xffffff,roughness:.94,vertexColors:true,side:T.DoubleSide}), dark=mat(0x263344), skin=mat(0xdca17c), hair=mat(0x35251f), orange=mat(0xff6736), blue=mat(0x197caa), black=mat(0x201c20), tan=mat(0xb8753e);let selected=0,mode='menu';
-function mesh(g,m,p,x=0,y=0,z=0){let a=new T.Mesh(g,m);a.position.set(x,y,z);a.castShadow=true;a.receiveShadow=true;p.add(a);return a}function ball(p,m,x,y,z,a,b,c){let o=mesh(new T.SphereGeometry(1,20,14),m,p,x,y,z);o.scale.set(a,b,c);return o}function box(p,m,x,y,z,a,b,c){return mesh(new T.BoxGeometry(a,b,c),m,p,x,y,z)}function limb(p,m,a,b,r){let v=new T.Vector3(...a),w=new T.Vector3(...b),d=w.clone().sub(v);let o=mesh(new T.CapsuleGeometry(r,Math.max(.01,d.length()-2*r),4,10),m,p);o.position.copy(v.add(w).multiplyScalar(.5));o.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),d.normalize());return o}function ski(parent,x,z,len){let p=new T.Group();p.position.set(x,0,z);parent.add(p);(parent.userData.skis??=[]).push(p);x=0;z=0;let sh=new T.Shape();sh.moveTo(-.055,-len*.46);sh.quadraticCurveTo(-.085,-len*.55,0,-len*.56);sh.quadraticCurveTo(.085,-len*.55,.055,-len*.46);sh.lineTo(.045,len*.43);sh.quadraticCurveTo(.07,len*.51,0,len*.52);sh.quadraticCurveTo(-.07,len*.51,-.045,len*.43);sh.closePath();let g=new T.ExtrudeGeometry(sh,{depth:.025,bevelEnabled:true,bevelSize:.009,bevelThickness:.008,bevelSegments:2,steps:1});let a=mesh(g,blue,p,x,.045,z);a.rotation.x=Math.PI/2;box(p,orange,x,.075,z-len*.28,.085,.014,len*.22);box(p,dark,x,.10,z,.11,.08,.22)}
+function mesh(g,m,p,x=0,y=0,z=0){let a=new T.Mesh(g,m);a.position.set(x,y,z);a.castShadow=true;a.receiveShadow=true;p.add(a);return a}function ball(p,m,x,y,z,a,b,c){let o=mesh(new T.SphereGeometry(1,p.userData.fine?32:20,p.userData.fine?20:14),m,p,x,y,z);o.scale.set(a,b,c);return o}function box(p,m,x,y,z,a,b,c){return mesh(new T.BoxGeometry(a,b,c),m,p,x,y,z)}function limb(p,m,a,b,r){let v=new T.Vector3(...a),w=new T.Vector3(...b),d=w.clone().sub(v);let o=mesh(new T.CapsuleGeometry(r,Math.max(.01,d.length()-2*r),4,10),m,p);o.position.copy(v.add(w).multiplyScalar(.5));o.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),d.normalize());return o}function ski(parent,x,z,len){let p=new T.Group();p.position.set(x,0,z);parent.add(p);(parent.userData.skis??=[]).push(p);x=0;z=0;let sh=new T.Shape();sh.moveTo(-.055,-len*.46);sh.quadraticCurveTo(-.085,-len*.55,0,-len*.56);sh.quadraticCurveTo(.085,-len*.55,.055,-len*.46);sh.lineTo(.045,len*.43);sh.quadraticCurveTo(.07,len*.51,0,len*.52);sh.quadraticCurveTo(-.07,len*.51,-.045,len*.43);sh.closePath();let g=new T.ExtrudeGeometry(sh,{depth:.025,bevelEnabled:true,bevelSize:.009,bevelThickness:.008,bevelSegments:2,steps:1});let a=mesh(g,blue,p,x,.045,z);a.rotation.x=Math.PI/2;box(p,orange,x,.075,z-len*.28,.085,.014,len*.22);box(p,dark,x,.10,z,.11,.08,.22)}
 
 // Custom continuous ring meshes with UVs, shaped profiles and smooth normals.
 function sculpt(parent,material,rings,axis='y',segments=32){
@@ -312,7 +312,12 @@ function kit(i){
  kitCache.set(i,k);return k;
 }
 function tailored(parent,m,profile,wrinkle=.006){
- const o=sculpt(parent,m,profile,'y',40),g=o.geometry,p=g.attributes.position,uv=g.attributes.uv;
+ const fine=parent.userData.fine;
+ if(fine)profile=profile.flatMap((row,i)=>i===profile.length-1?[row]:[0,.25,.5,.75].map(t=>row.map((a,j)=>{
+ const b=profile[i+1][j],u=(b-(profile[i-1]?.[j]??a))*.5,v=((profile[i+2]?.[j]??b)-a)*.5;
+ return j===0?a+(b-a)*t:a+(b-a)*t*t*(3-2*t)+t*(1-t)*(u*(1-t)-v*t);
+ })));
+ const o=sculpt(parent,m,profile,'y',fine?56:40),g=o.geometry,p=g.attributes.position,uv=g.attributes.uv;
  const start=profile[0][0],span=profile.at(-1)[0]-start;
  for(let j=0;j<p.count;j++){
    const a=uv.getX(j)*Math.PI*2,t=(p.getY(j)-start)/span;
@@ -408,16 +413,84 @@ function costume(i,torso,head){
  for(let j=0;j<2;j++)box(torso,scarf,.11+j*.105,.487,.311,.096,.32-.08*j,.039).rotation.z=.15;
 }
 
+// A smooth, curved cloth surface follows the two solved bones at each joint.
+function clothTube(parent,m,leg){
+ const rows=24,cols=20,g=new T.PlaneGeometry(1,1,cols,rows),p=g.attributes.position;
+ const o=mesh(g,m,parent);o.frustumCulled=false;
+ const radii=leg?[.122,.158,.155,.145,.136,.132,.125,.129,.113]:[.031,.127,.134,.125,.119,.116,.108,.101,.084];
+ return (a,b,c)=>{
+  const path=new T.CatmullRomCurve3([leg?a:a.clone().add(vec(0,.1,0)),a.clone().lerp(b,.5),b,b.clone().lerp(c,.55),c]);
+  let right=vec(1,0,0),vertex=vec();
+  for(let i=0;i<=rows;i++){
+   const t=i/rows,center=path.getPoint(t),axis=path.getTangent(t);
+   right.addScaledVector(axis,-right.dot(axis)).normalize();
+   const other=axis.clone().cross(right),u=t*8,j=Math.min(7,Math.floor(u)),r=T.MathUtils.lerp(radii[j],radii[j+1],u-j);
+   for(let h=0;h<=cols;h++){
+    const th=h/cols*6.28318530718,fold=.004*Math.sin(52*t+2*Math.cos(th*2))+.006*Math.cos(88*t+Math.sin(th*3)*2)*Math.exp(-((t-.53)**2)*55);
+    const v=vertex.copy(center).addScaledVector(right,(r+fold)*Math.cos(th)).addScaledVector(other,(r+fold)*Math.sin(th));
+    p.setXYZ(i*(cols+1)+h,v.x,v.y,v.z);
+   }
+  }
+  p.needsUpdate=true;g.computeVertexNormals();
+  for(let i=0;i<=rows;i++){const n=g.attributes.normal,j=i*(cols+1),v=vec().fromBufferAttribute(n,j).add(vec().fromBufferAttribute(n,j+cols)).normalize();n.setXYZ(j,...v);n.setXYZ(j+cols,...v)}
+ };
+}
+
+function outfitKurt(kurt,K){
+ const rig=kurt.userData.rig;rig.deluxe=true;
+const metal=new T.MeshStandardMaterial({color:0xc2d7e6,roughness:.31,metalness:.32}),gold=mat(0xffb51c);
+function cord(parent,m,points,r){return mesh(new T.TubeGeometry(new T.CatmullRomCurve3(points.map(a=>vec(...a))),20,r,8),m,parent)}
+for(const f of [-1,1]){
+ const arm=rig.arms.find(a=>a.side===f),leg=rig.legs.find(a=>a.side===f);
+ for(const node of [arm.upper,arm.fore,arm.elbow,leg.knee,leg.thigh,leg.shin])node.visible=false;
+ leg.fabric=clothTube(rig.local,K.pants,true);arm.fabric=clothTube(rig.torso,K.sleeve,false);
+ for(let end of [-1,1]){
+ const z=end*.215;ball(leg.ski,rubber,0,.124,z,.074,.056,.076);ball(leg.ski,K.accent,0,.16,z,.061,.024,.05);
+ for(const side of [-1,1])ball(leg.ski,metal,side*.071,.119,z,.008,.018,.019);
+ }
+ const pole=new T.Group();kurt.add(pole);arm.pole=pole;
+ limb(pole,dark,[0,.09,0],[0,-1.23,0],.014);limb(pole,rubber,[0,.11,0],[0,-.135,0],.027);
+ limb(pole,K.accent,[0,-.18,0],[0,-.56,0],.015);limb(pole,metal,[0,-.59,0],[0,-1.18,0],.012);
+ ball(pole,black,0,-1.13,0,.065,.014,.065);
+ cord(pole,black,[[0,.087,0],[.06*f,.02,.08],[.084*f,-.055,.065],[0,-.08,0]],.008);
+ for(let j=0;j<3;j++){ball(arm.hand,rubber,.05,j*.43-.42,-.57,.79,.263,.52);box(leg.boot,metal,f*.092,.093-.072*j,-.076,.042,.024,.094)}
+ cord(rig.head,steelEdge,[[f*.095,.27,.112],[f*.139,.226,.117],[f*.181,.144,.126]],.005);
+ for(let j=0;j<3;j++)ball(rig.head,rubber,f*(.06+j*.038),.296-j*.015,-.042,.009,.009,.046);
+ ball(rig.head,trim,f*.23,-.025,.018,.02,.068,.071);
+ ball(rig.head,K.accent,f*.247,-.025,.018,.007,.031,.033);
+ cord(rig.torso,trim,[[f*.127,.068,-.188],[f*.186,.146,-.182],[f*.226,.252,-.161]],.008);
+ limb(rig.torso,metal,[f*.226,.252,-.161],[f*.216,.212,-.169],.009);
+}
+cord(rig.torso,trim,[[0,-.046,-.205],[0,.126,-.215],[0,.3,-.245],[0,.46,-.245],[0,.62,-.166]],.009);
+limb(rig.torso,metal,[0,.505,-.233],[0,.449,-.254],.011);
+
+ kurt.userData.poles=rig.arms.map(a=>a.pole);
+}
+// Cloth is rebuilt from the same joint transforms for skiing, falling and replay.
+function fitKurt(r){
+ for(const l of r.legs)l.fabric(l.thigh.position,l.knee.position,l.boot.position);
+ for(const a of r.arms)a.fabric(a.upper.position,a.elbow.position,a.hand.position);
+}
+function movePoles(r,q,h,k){
+ r.torso.updateMatrix();
+ for(const a of r.arms){
+  const f=a.side,p=a.pole;
+  p.position.copy(a.hand.position).applyMatrix4(r.torso.matrix);
+  const drop=Math.min(p.position.y-.035,.94-.15*f*q)*(1-.75*h);
+  const side=f*(.27+.26*h+.16*k)+.15*q;
+  p.quaternion.setFromUnitVectors(vec(0,-1,0),vec(side,-drop,Math.sqrt(Math.max(.01,1.23**2-side**2-drop**2))).normalize());
+ }
+}
 function articulatedSkier(i){let p=new T.Group(),cfg=roster[i],sc=cfg.scale,local=new T.Group();local.scale.setScalar(sc);p.add(local);p.userData.arms=[];p.userData.legs=[];
  const k=kit(i),coat=k.coat,helmetMat=new T.MeshStandardMaterial({color:cfg.helmet,roughness:.33});
- const torso=new T.Group();local.add(torso);
+ const torso=new T.Group();torso.userData.fine=i===0;local.add(torso);
  tailored(torso,coat,[[-.093,0,.03,.24,.17],[-.08,0,.03,.307,.223],[-.038,0,.03,.324,.236],[.03,0,.02,.305,.23],[.075,0,.02,.333,.244],[.13,0,.02,.32,.239],[.23,0,0,.317,.23],[.31,0,0,.34,.241],[.46,0,0,.369,.239],[.54,0,0,.365,.216],[.61,0,0,.286,.179],[.655,0,0,.17,.146],[.67,0,0,.04,.04]],.009);
  ball(torso,pants,0,-.032,.025,.287,.126,.202);
  ball(torso,trim,0,.7,0,.178,.169,.161);
  tailored(torso,shell,[[.49,0,.18,.12,.08],[.54,0,.165,.234,.161],[.62,0,.142,.248,.17],[.693,0,.087,.21,.172],[.709,0,.085,.18,.144]],.008);
  tailored(torso,k.accent,[[.62,0,0,.214,.185],[.703,0,0,.209,.189],[.731,0,0,.18,.162]],.004);
  for(const f of [-1,1])limb(torso,trim,[f*.12,.663,-.157],[f*.135,.442,-.229],.009);
- const head=new T.Group();head.position.set(0,.84,0);torso.add(head);let hs=i===5?1.19:i===6?1:i>=2?1.08:1;head.scale.setScalar(hs);
+ const head=new T.Group();head.userData.fine=i===0;head.position.set(0,.84,0);torso.add(head);let hs=i===0?.91:i===5?1.19:i===6?1:i>=2?1.08:1;head.scale.setScalar(hs);
  ball(head,faceSkin,0,.01,-.02,.205,.235,.198);
  if(i===0){
    tailored(head,hair,[[-.097,0,.097,.128,.097],[-.07,0,.082,.177,.125],[.02,0,.066,.202,.159],[.071,0,.057,.206,.162]],.008);
@@ -434,10 +507,10 @@ function articulatedSkier(i){let p=new T.Group(),cfg=roster[i],sc=cfg.scale,loca
  tailored(boot,shell,[[-.158,0,-.04,.105,.211],[-.094,0,-.04,.114,.211],[-.028,0,0,.109,.13],[.12,0,.015,.11,.115]],0);
  for(let h of [-.045,.025,.089])box(boot,k.accent,0,h,-.072,.19,.029,.103);
  let thigh=garment(local,k.pants,.158),shin=garment(local,k.pants,.132),knee=ball(local,pants,0,0,0,.129,.124,.132);
- let shoulder=ball(torso,shell,side*.305,.49,0,.137,.14,.133),upper=garment(torso,k.sleeve,.126),fore=garment(torso,k.sleeve,.108),elbow=ball(torso,shell,0,0,0,.113,.108,.11),hand=ball(torso,rubber,0,0,0,.09,.102,.107);
- ball(hand,k.accent,side*.85,0,0,.24,.68,.7);ball(hand,rubber,-side*.8,.18,-.34,.42,.56,.52);
+ let shoulder=i===0?null:ball(torso,shell,side*.305,.49,0,.137,.14,.133),upper=garment(torso,k.sleeve,.126),fore=garment(torso,k.sleeve,.108),elbow=ball(torso,shell,0,0,0,.113,.108,.11),hand=ball(torso,rubber,0,0,0,.09,.102,.107);
+ ball(hand,k.accent,side*.85,0,0,i===0?.17:.24,i===0?.47:.68,i===0?.49:.7);ball(hand,rubber,-side*.8,.18,-.34,.42,.56,.52);
  legs.push({side,thigh,shin,knee,boot, ski:sg});arms.push({side,upper,fore,elbow,hand});}
- p.userData.rig={torso,head,legs,arms,local,flight:0,turn:0,bend:.35,reach:0,turnVelocity:0};if(i===6){let walker=new T.Group();walker.scale.setScalar(sc);p.add(walker);let steel=new T.MeshStandardMaterial({color:0xb5c2c9,metalness:.65,roughness:.36}),redFrame=mat(0xb22d39),rubber=mat(0x20262c),wheels=[];for(let f of [-1,1]){let xx=f*.32;limb(walker,redFrame,[xx,.16,-1.02],[xx,.70,-.76],.036);limb(walker,redFrame,[xx,.16,-.38],[xx,.70,-.76],.036);limb(walker,steel,[xx,.70,-.76],[xx,1.08,-.52],.029);limb(walker,rubber,[xx,1.08,-.62],[xx,1.08,-.43],.043);limb(walker,steel,[xx,.36,-.94],[xx,.36,-.40],.025);for(let zz of [-1.02,-.38]){let w=new T.Group();w.position.set(xx,.135,zz);walker.add(w);let tire=mesh(new T.TorusGeometry(.101,.032,8,20),rubber,w);tire.rotation.y=Math.PI/2;let hub=mesh(new T.CylinderGeometry(.065,.065,.04,12),steel,w);hub.rotation.z=Math.PI/2;box(w,redFrame,0,0,0,.045,.025,.17);wheels.push(w);}}limb(walker,steel,[-.32,.68,-.76],[.32,.68,-.76],.033);box(walker,rubber,0,.71,-.76,.58,.075,.32);box(walker,redFrame,0,.49,-.80,.43,.20,.27);p.userData.walker=walker;p.userData.wheels=wheels;}animateSkier(p,0,.35,0,1/60,false,0);return p;
+ p.userData.rig={torso,head,legs,arms,local,flight:0,turn:0,bend:.35,reach:0,turnVelocity:0};if(i===0)outfitKurt(p,k);if(i===6){let walker=new T.Group();walker.scale.setScalar(sc);p.add(walker);let steel=new T.MeshStandardMaterial({color:0xb5c2c9,metalness:.65,roughness:.36}),redFrame=mat(0xb22d39),rubber=mat(0x20262c),wheels=[];for(let f of [-1,1]){let xx=f*.32;limb(walker,redFrame,[xx,.16,-1.02],[xx,.70,-.76],.036);limb(walker,redFrame,[xx,.16,-.38],[xx,.70,-.76],.036);limb(walker,steel,[xx,.70,-.76],[xx,1.08,-.52],.029);limb(walker,rubber,[xx,1.08,-.62],[xx,1.08,-.43],.043);limb(walker,steel,[xx,.36,-.94],[xx,.36,-.40],.025);for(let zz of [-1.02,-.38]){let w=new T.Group();w.position.set(xx,.135,zz);walker.add(w);let tire=mesh(new T.TorusGeometry(.101,.032,8,20),rubber,w);tire.rotation.y=Math.PI/2;let hub=mesh(new T.CylinderGeometry(.065,.065,.04,12),steel,w);hub.rotation.z=Math.PI/2;box(w,redFrame,0,0,0,.045,.025,.17);wheels.push(w);}}limb(walker,steel,[-.32,.68,-.76],[.32,.68,-.76],.033);box(walker,rubber,0,.71,-.76,.58,.075,.32);box(walker,redFrame,0,.49,-.80,.43,.20,.27);p.userData.walker=walker;p.userData.wheels=wheels;}animateSkier(p,0,.35,0,1/60,false,0);return p;
 }
 // Analytic two-segment IK: constant limb lengths, with a preferred knee/elbow bend direction.
 function solveJoint(a,b,l1,l2,pole){let axis=b.clone().sub(a),raw=axis.length();if(raw<.0001)axis.set(0,1,0);else axis.divideScalar(raw);let d=T.MathUtils.clamp(raw,Math.abs(l1-l2)+.001,l1+l2-.001),along=(l1*l1-l2*l2+d*d)/(2*d),height=Math.sqrt(Math.max(0,l1*l1-along*along));let perp=pole.clone().addScaledVector(axis,-pole.dot(axis));if(perp.lengthSq()<.00001){perp.set(1,0,0).addScaledVector(axis,-axis.x);if(perp.lengthSq()<.00001)perp.set(0,0,1).addScaledVector(axis,-axis.z);}return a.clone().addScaledVector(axis,along).addScaledVector(perp.normalize(),height);}
@@ -459,10 +532,19 @@ function animateSkier(p,turn,bend,reach,dt,flying,t){
  const q=r.turn,c=r.bend,k=r.reach,h=r.flight,sc=r.local.scale.x;
  const style=p.userData.grip||'Safety',cross=style==='Mute',two=style==='Double';
  const side=two?0:1,hipY=1.04-.37*c-.075*Math.abs(q)+.014*Math.sin(t*5)*(1-h)+.18*k;
- const shift=q*.16+side*k*.06,twist=(p.userData.twist||0);
+ const shift=q*(r.deluxe?.34-.18*h:.16)+side*k*.06,twist=(p.userData.twist||0);
  r.torso.position.set(shift,hipY,.045+.15*c);
  r.torso.rotation.set(-.12-.45*c-.34*k,-q*.4+.04*r.turnVelocity+twist-.12*k*side,-q*.27-.25*k*side);
  r.head.rotation.set(.11+.35*c+.16*k,q*.37+twist*.5+(p.userData.switchRide?.73:0),q*.18);
+ if(r.deluxe){
+  const flow=(1-h)*(1-k);
+  r.torso.position.z+=.052*flow;
+  r.torso.rotation.x-=.106*flow;
+  r.torso.rotation.y+=.57*q*flow;
+  r.torso.rotation.z+=.05*q*flow;
+  r.head.rotation.x+=.035*flow;
+  r.head.rotation.y+=.05*r.turnVelocity*flow;
+ }
  const tail=r.torso.userData.tail;if(tail)tail.rotation.set(.16*Math.sin(9*t)+h*.41,q*.5,.17*Math.cos(7*t)+q*.32);
  const targets=[];
  for(const l of r.legs){
@@ -470,8 +552,8 @@ function animateSkier(p,turn,bend,reach,dt,flying,t){
    const tuck=k*(active?1:.36),sg=l.ski;
    const sideX=f*(.184+.042*Math.abs(q)+h*.085-(cross?.155:.03)*k);
    const lift=.12*h+tuck*.36+(cross&&f===1?.12*k:0);
-   sg.position.set(sideX*sc,(lift+.035*Math.abs(q))*sc,(f*q*.15-.18*tuck+.1*h*f)*sc);
-   sg.rotation.set(.13*h+.36*tuck,-q*.095+(cross?.54*k*f:-.1*f*h),-.27*q*(1-h)+f*.21*tuck);
+   sg.position.set(sideX*sc,(lift+.035*Math.abs(q))*sc,(f*q*(r.deluxe?-.154:.15)-.18*tuck+.1*h*f)*sc);
+   sg.rotation.set(.13*h+.36*tuck,-q*.095+(cross?.54*k*f:-.1*f*h),-(r.deluxe?.48:.27)*q*(1-h)+f*.21*tuck);
    const foot=vec(0,.22,.006).applyQuaternion(sg.quaternion).add(sg.position.clone().divideScalar(sc));
    l.boot.position.copy(foot);l.boot.quaternion.copy(sg.quaternion);
    const hip=vec(shift+f*.153,hipY+q*f*.055,r.torso.position.z);
@@ -483,6 +565,10 @@ function animateSkier(p,turn,bend,reach,dt,flying,t){
  for(const arm of r.arms){
    const f=arm.side,sh=vec(f*.305,.50,0);
    const hand=vec(f*(.51+.115*Math.abs(q))-.13*q,.085+.31*f*q+.052*Math.sin(t*5+f),-.42+.20*f*q+.045*r.turnVelocity);
+   if(r.deluxe){
+    const u=q-.052*r.turnVelocity;
+    hand.set(f*(.529+.115*u*u)-.062*q,.19-.098*f*u+.025*Math.cos(t*3),-.4+.155*f*u+.026*r.turnVelocity);
+   }
    hand.lerp(vec(f*(.92+.19*k),.55+f*.14+.15*k,-.05+twist*f+.43*k),h);
    if(p.userData.walker)hand.copy(vec(f*.32,1.08,-.52).sub(r.torso.position).applyQuaternion(r.torso.quaternion.clone().invert()));
    if(two||f===1)hand.lerp(targets[cross||f<0?0:1],k);
@@ -491,6 +577,7 @@ function animateSkier(p,turn,bend,reach,dt,flying,t){
    const el=solveJoint(sh,hand,.36,.365,vec(f*.83,-.4,.51));
    placeSegment(arm.upper,sh,el);placeSegment(arm.fore,el,hand);arm.elbow.position.copy(el);arm.hand.position.copy(hand);
  }
+ if(r.deluxe){fitKurt(r);movePoles(r,q,h,k)}
 }
 function character(i){if(i!==1)return articulatedSkier(i);let p=new T.Group();p.userData.arms=[];p.userData.legs=[];
  {
@@ -1119,12 +1206,16 @@ function beginFall(hit=0,impact=0){
  $('trick').hidden=true;crash=1;air=false;grinding=null;grindTime=0;
  hopRequested=false;spinGoal=0;rideSwitch(false);
  player.updateMatrixWorld(true);
- const kit=[...(player.userData.skis||[]),...(player.userData.walker?[player.userData.walker]:[])];
+ const kit=[...(player.userData.skis||[]),...(player.userData.poles||[]),...(player.userData.walker?[player.userData.walker]:[])];
  for(const [i,original] of kit.entries()){
-   const obj=original.clone(true),sign=i%2?1:-1;
+   const pole=player.userData.poles?.includes(original),obj=pole?new T.Group():original.clone(true),sign=i%2?1:-1;
    original.getWorldPosition(obj.position);original.getWorldQuaternion(obj.quaternion);original.getWorldScale(obj.scale);
+   if(pole){
+    const shaft=original.clone(true);shaft.position.set(0,0,-.56);shaft.rotation.set(-Math.PI/2,0,0);obj.add(shaft);
+    obj.position.add(vec(0,-.56,0).applyQuaternion(obj.quaternion));obj.rotateX(Math.PI/2);
+   }
    original.visible=false;scene.add(obj);
-   debris.push({obj,original,dx:lateral*.55+sign*(1.9+Math.random()*2.9),dy:1.55+energy*2+Math.random(),
+   debris.push({obj,original,pole,dx:lateral*.55+sign*(1.9+Math.random()*2.9),dy:1.55+energy*2+Math.random(),
     dz:v*(.59+Math.random()*.32),pitch:sign*(3+energy*5),spin:sign*(2+Math.random()*4),
     bank:(Math.random()-.5)*8,walker:original===player.userData.walker});
  }
@@ -1137,7 +1228,7 @@ function looseGear(dt){
    d.dy-=18*dt;p.x+=d.dx*dt;p.z-=d.dz*dt;p.y+=d.dy*dt;
    o.rotateX(d.pitch*dt);o.rotateY(d.spin*dt);o.rotateZ(d.bank*dt);
    const axis=vec(0,0,1).applyQuaternion(o.quaternion);
-   const len=d.walker?.6:((selected===1?.32:.96)*d.original.scale.z);
+   const len=d.pole?.67:d.walker?.6:((selected===1?.32:.96)*d.original.scale.z);
    let floor=ground(p.x,-p.z);
    for(const f of [-len,len])floor=Math.max(floor,ground(p.x+axis.x*f,-p.z-axis.z*f)-axis.y*f);
    if(p.y<=floor+.035){
@@ -1242,7 +1333,7 @@ function updateFall(dt){
  player.scale.y=1;
  const bend=T.MathUtils.lerp(.46+.44*tuck+.51*rise,.23,stand);
  animateSkier(player,0,bend,0,dt,false,0);
- fallPose(down,push,tuck);
+ fallPose(down,push,tuck);if(rig?.deluxe)fitKurt(rig);
  const pivot=rig?rig.torso.position.clone().multiplyScalar(f.scale):vec(0,.66,0);
  const offset=pivot.clone().applyQuaternion(player.quaternion);
  const floor=ground(x,z);
@@ -1469,6 +1560,7 @@ function poseAt(t){
   o.quaternion.fromArray(l.pose,n+3).slerp(rot.fromArray(r.pose,n+3),a);
   o.scale.fromArray(l.pose,n+7).lerp(tmp.fromArray(r.pose,n+7),a);
  }
+ if(player.userData.rig?.deluxe)fitKurt(player.userData.rig);
 }
 function beginReplay(){
  replay={time:0,eye:cam.position.clone(),rot:cam.quaternion.clone(),fov:cam.fov,hidden:[]};
@@ -1717,7 +1809,7 @@ animateSkier(player,facing*carve*(air?.34:1),crouch,grabbing?flightPose:0,dt,air
 for(let part of player.userData.poseParts||[]){let w=part.morphTargetInfluences,targets=[air?.12:Math.min(.85,.25+v*.013+landing*.52+braking*.25),Math.max(0,-carve)*.85,Math.max(0,carve)*.85,grabbing?.85:0];for(let j=0;j<4;j++)w[j]=T.MathUtils.lerp(w[j],targets[j],blend(10,dt));}if(player.userData.body){player.userData.body.rotation.x=T.MathUtils.lerp(player.userData.body.rotation.x,grabbing?-.36:air?-.12:-.15-Math.min(v/90,.24),.15);player.userData.body.rotation.z=T.MathUtils.lerp(player.userData.body.rotation.z,-steer*.12,.15);}if(player.userData.imported){player.userData.imported.rotation.x=T.MathUtils.lerp(player.userData.imported.rotation.x,grabbing?.18:!air?-.07:0,blend(8,dt));player.userData.imported.rotation.z=T.MathUtils.lerp(player.userData.imported.rotation.z,air?0:carve*.12,blend(7,dt));}player.scale.y=T.MathUtils.lerp(player.scale.y,player.userData.rig||player.userData.poseParts?.length?1:grabbing?(selected?.84:.77):(!air&&!selected?.96:1),blend(9,dt));for(let a of player.userData.arms)a.rotation.x=T.MathUtils.lerp(a.rotation.x,grabbing?-1.05:0,.22);for(let wheel of player.userData.wheels||[])wheel.rotation.x-=facing*v*dt/.135;player.position.set(x,y-(off&&!air?(.12+.085*Math.abs(steer)+.12*landing)*roster[selected].scale:0),-z);sun.position.set(x+18,y+15,-z-39);sun.target.position.set(x,y,-z-1);player.rotation.set(
   air?flip:Math.atan((ground(x,z+.55)-ground(x,z-.55))/1.1),
   (backwards?Math.PI:0)+(air?spin+launchYaw:-Math.atan2(lateral,Math.max(v,5))*.85),
-  air?flightPose*(grabbing?.31:flip&&spin?.42:.08):grinding?.12:-facing*steer*.24);
+  air?flightPose*(grabbing?.31:flip&&spin?.42:.08):grinding?.12:-facing*(player.userData.rig?.deluxe?carve*.085:steer*.24));
 if(air){
  // Rotate around the centre of mass, not the bindings.
  const pivot=selected===1?.59:roster[selected].scale*.89;
